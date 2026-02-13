@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pomodoro Timer</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Pomodoro Timer</h2>
+    <div class="mode" id="mode">Work</div>
+
+    <div class="progress-circle" id="progress">
+        <div class="timer" id="timer">25:00</div>
+    </div>
+
+    <div>
+         
+    <button class="start" onclick="startTimer()">Start</button>
+    <button class="pause" onclick="pauseTimer()">Pause</button>
+    <button class="reset" onclick="resetTimer()">Reset</button>
+    <button class="skip" onclick="skipSession()">Skip</button>
+    <button class="reset" onclick="newSession()">New Session</button>
+
+    </div>
+
+    <div class="sessions">
+        Completed Work Sessions: <span id="sessionCount">0</span>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
